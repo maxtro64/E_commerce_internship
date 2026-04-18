@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir:*)",
+      "Bash(dotnet restore:*)",
+      "Bash(dotnet ef:*)",
+      "Bash(dotnet build:*)",
+      "Bash(sqllocaldb i:*)",
+      "Bash(Get-Service *Sql*)",
+      "Bash(docker --version)",
+      "Bash(winget list:*)",
+      "Bash(dotnet --list-sdks)",
+      "Bash(dotnet --list-runtimes)",
+      "Bash(sqlcmd -?)",
+      "Bash(winget search:*)"
+    ]
+  }
+}
